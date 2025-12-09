@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelNest Studio - Web Design & Digital Marketing Agency</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">PixelNest Studio</div>
+        <button class="hamburger" onclick="toggleMobileMenu()" id="menuBtn">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" onclick="toggleMobileMenu()">About</a></li>
+            <li><a href="#services" onclick="toggleMobileMenu()">Services</a></li>
+            <li><a href="#portfolio" onclick="toggleMobileMenu()">Portfolio</a></li>
+            <li><a href="#pricing" onclick="toggleMobileMenu()">Pricing</a></li>
+            <li><a href="#contact" onclick="toggleMobileMenu()">Contact</a></li>
+        </ul>
+        <button class="btn-nav" onclick="openAuditModal()">Book Free Audit</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Digital Success Starts Here</h1>
+            <p>We craft stunning web designs, boost your SEO rankings, and create high-converting campaigns that drive real results for your business.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openAuditModal()">Book Free Audit</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About PixelNest Studio</h2>
+                <p>Creative Excellence & Digital Innovation</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>PixelNest Studio is a forward-thinking digital agency specializing in web design, SEO optimization, PPC advertising, and strategic content creation. We've helped 200+ businesses transform their digital presence.</p>
+                    <p>Our team of experts combines creativity with data-driven strategies to deliver measurable results. We believe in building long-term partnerships with our clients.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>200+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h4>150+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h4>8+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">📊 Analytics & Growth</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Comprehensive Digital Solutions Tailored to Your Needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Web Design</h3>
+                    <p>Beautiful, responsive websites that captivate your audience and drive conversions. Mobile-first design for all devices.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>SEO Optimization</h3>
+                    <p>Rank higher on Google. Our proven SEO strategies increase organic traffic and boost your online visibility.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📢</div>
+                    <h3>PPC Advertising</h3>
+                    <p>Targeted ad campaigns that deliver immediate results. ROI-focused strategies on Google Ads and social platforms.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✍️</div>
+                    <h3>Content Writing</h3>
+                    <p>Compelling, SEO-optimized content that engages readers and converts them into loyal customers.</p>
+                    <a href="#contact">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portfolio & Case Studies</h2>
+                <p>See How We Transform Businesses</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">E-Commerce Platform Redesign</div>
+                    <div class="portfolio-content">
+                        <h3>E-Commerce Transformation</h3>
+                        <p>Increased sales by 150% through strategic UX design and conversion optimization.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Web Design</span>
+                            <span class="tag">UX/UI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">SaaS Platform Launch</div>
+                    <div class="portfolio-content">
+                        <h3>SaaS Growth Campaign</h3>
+                        <p>Achieved 50k+ qualified leads through integrated SEO & PPC strategy.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">SEO</span>
+                            <span class="tag">PPC</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">Corporate Branding</div>
+                    <div class="portfolio-content">
+                        <h3>Brand Identity Design</h3>
+                        <p>Complete brand overhaul including logo, website, and marketing collateral.</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">Branding</span>
+                            <span class="tag">Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Real Results from Real Businesses</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;PixelNest transformed our online presence completely. Our website traffic increased 300% in just 6 months!&quot;</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>CEO, TechStart India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;Professional team, exceptional results. They understood our goals and delivered beyond expectations. Highly recommended!&quot;</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PS</div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Marketing Director, FashionHub</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">&quot;Best investment for our business. Their SEO strategy brought us to the first page of Google. Fantastic support!&quot;</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AJ</div>
+                        <div class="author-info">
+                            <h4>Amit Joshi</h4>
+                            <p>Founder, DigiStore Solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Pricing Plans</h2>
+                <p>Flexible Packages for Businesses of All Sizes</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">₹15,000<span>/month</span></div>
+                    <ul class="features">
+                        <li>Website Audit</li>
+                        <li>SEO Optimization</li>
+                        <li>5 Blog Posts</li>
+                        <li>Monthly Report</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openAuditModal()">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <span class="badge">Most Popular</span>
+                    <h3>Professional</h3>
+                    <div class="price">₹35,000<span>/month</span></div>
+                    <ul class="features">
+                        <li>Website Design & Dev</li>
+                        <li>Advanced SEO</li>
+                        <li>PPC Management</li>
+                        <li>15 Blog Posts</li>
+                        <li>Weekly Reporting</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openAuditModal()">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Custom<span>/month</span></div>
+                    <ul class="features">
+                        <li>Everything in Professional</li>
+                        <li>Dedicated Account Manager</li>
+                        <li>Custom Strategy</li>
+                        <li>24/7 Support</li>
+                        <li>Priority Service</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="openAuditModal()">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Get in Touch</h2>
+                <p style="color: rgba(255,255,255,0.9);">We're ready to help you succeed</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <h4>Address</h4>
+                            <p>Jaipur, Rajasthan, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-text">
+                            <h4>Email</h4>
+                            <p>hello@pixelnest.studio</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-text">
+                            <h4>Phone</h4>
+                            <p>+91 8000 XXXXX</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 PixelNest Studio. All rights reserved. | Transforming Digital Dreams into Reality</p>
+    </footer>
+
+    <!-- Audit Modal -->
+    <div id="auditModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAuditModal()">&times;</button>
+            <h2>Book Your Free Website Audit</h2>
+            <p>Get a comprehensive analysis of your website's performance, SEO potential, and conversion opportunities.</p>
+            <form onsubmit="handleAuditFormSubmit(event)">
+                <div class="form-group">
+                    <label for="auditName">Full Name</label>
+                    <input type="text" id="auditName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="auditEmail">Email Address</label>
+                    <input type="email" id="auditEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="auditWebsite">Website URL</label>
+                    <input type="url" id="auditWebsite" name="website" placeholder="https://example.com">
+                </div>
+                <button type="submit" class="btn-submit">Schedule Free Audit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta" onclick="openAuditModal()">
+        💡 Book Free Audit
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
